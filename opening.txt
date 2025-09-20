@@ -1,0 +1,4 @@
+---------------------------------------
+🎲 THE GAME OF LIFE (Python Edition) 🎲
+---------------------------------------
+Welcome to The Game Of Life, python edition. This is The Game of Life, but with slight modifications to adapt it to a text form. You'll be able to play from 2-4 players, and traverse the board. Getting a job, house, and more is all part of The Game of Life! The game is played until  The player who ends with the most money WINS!!!
